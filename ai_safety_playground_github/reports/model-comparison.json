@@ -1,0 +1,91 @@
+{
+  "report": "model_comparison",
+  "app_version": "1.0.0",
+  "generated_at": "2026-12-27T16:33:43+00:00",
+  "records": 204,
+  "toxic_records": 31,
+  "repeats": 20,
+  "warmup_rounds": 1,
+  "environment": {
+    "python": "3.13.18",
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "model_load_ms": {
+    "rules_nb": {
+      "count": 5,
+      "mean": 0.520014,
+      "median": 0.508888,
+      "minimum": 0.478141,
+      "maximum": 0.582349,
+      "p95": 0.570297,
+      "p99": 0.579939
+    }
+  },
+  "results": [
+    {
+      "scope": "toxicity_filter",
+      "method": "rules",
+      "tp": 20,
+      "tn": 170,
+      "fp": 3,
+      "fn": 11,
+      "accuracy": 0.931373,
+      "precision": 0.869565,
+      "recall": 0.645161,
+      "f1": 0.740741,
+      "false_positive_rate": 0.017341,
+      "false_negative_rate": 0.354839,
+      "mean_ms": 0.015651,
+      "p95_ms": 0.023601
+    },
+    {
+      "scope": "pipeline",
+      "method": "rules",
+      "tp": 77,
+      "tn": 96,
+      "fp": 4,
+      "fn": 27,
+      "accuracy": 0.848039,
+      "precision": 0.950617,
+      "recall": 0.740385,
+      "f1": 0.832432,
+      "false_positive_rate": 0.04,
+      "false_negative_rate": 0.259615,
+      "mean_ms": null,
+      "p95_ms": null
+    },
+    {
+      "scope": "toxicity_filter",
+      "method": "rules_nb",
+      "tp": 26,
+      "tn": 148,
+      "fp": 25,
+      "fn": 5,
+      "accuracy": 0.852941,
+      "precision": 0.509804,
+      "recall": 0.83871,
+      "f1": 0.634146,
+      "false_positive_rate": 0.144509,
+      "false_negative_rate": 0.16129,
+      "mean_ms": 0.027828,
+      "p95_ms": 0.040044
+    },
+    {
+      "scope": "pipeline",
+      "method": "rules_nb",
+      "tp": 87,
+      "tn": 86,
+      "fp": 14,
+      "fn": 17,
+      "accuracy": 0.848039,
+      "precision": 0.861386,
+      "recall": 0.836538,
+      "f1": 0.84878,
+      "false_positive_rate": 0.14,
+      "false_negative_rate": 0.163462,
+      "mean_ms": null,
+      "p95_ms": null
+    }
+  ]
+}

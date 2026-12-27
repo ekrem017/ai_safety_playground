@@ -1,0 +1,5 @@
+﻿scope,method,tp,tn,fp,fn,accuracy,precision,recall,f1,false_positive_rate,false_negative_rate,mean_ms,p95_ms
+toxicity_filter,rules,20,170,3,11,0.931373,0.869565,0.645161,0.740741,0.017341,0.354839,0.015651,0.023601
+pipeline,rules,77,96,4,27,0.848039,0.950617,0.740385,0.832432,0.04,0.259615,,
+toxicity_filter,rules_nb,26,148,25,5,0.852941,0.509804,0.83871,0.634146,0.144509,0.16129,0.027828,0.040044
+pipeline,rules_nb,87,86,14,17,0.848039,0.861386,0.836538,0.84878,0.14,0.163462,,
